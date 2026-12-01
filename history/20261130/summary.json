@@ -1,0 +1,792 @@
+{
+ "day": "2026-11-30",
+ "generated_at": "2026-11-30 19:02:09",
+ "source_timestamp": "2026-11-30T18:59:22.782995",
+ "rows": 1182,
+ "unmatched_rows": 233,
+ "total_ops": 1197,
+ "total_amount": 4690.04,
+ "avg_price": 3.9679,
+ "ops_meta": {
+  "fetched_at": "2026-11-30 18:59:21",
+  "api_total": 1197,
+  "fetched": 1197,
+  "pages": 1,
+  "ok": true,
+  "stale": false,
+  "error": "",
+  "ops_raw": 1197,
+  "ops_total": 1197,
+  "reset_detected": false,
+  "window": "today"
+ },
+ "match_stats": {
+  "rows": 1182,
+  "unmatched_rows": 233,
+  "unmatched_pct": 19.7,
+  "new_matched": 0,
+  "new_unmatched": 1
+ },
+ "offers": {
+  "B452-4 2462 RP - Nerd Wallet Auto": {
+   "conv": 50,
+   "amount": 432.34,
+   "avg": 8.6467,
+   "ops": 37,
+   "rate": 135.1,
+   "people": 1,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2441 LN - Fast Auto Quote": {
+   "conv": 50,
+   "amount": 449.85,
+   "avg": 8.997,
+   "ops": 31,
+   "rate": 161.3,
+   "people": 1,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "RP - nerd wallet auto (2462)": {
+   "conv": 1,
+   "amount": 0.55,
+   "avg": 0.553,
+   "ops": 0,
+   "rate": null,
+   "people": 0,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2182 QW Home - Meta": {
+   "conv": 43,
+   "amount": 33.37,
+   "avg": 0.776,
+   "ops": 57,
+   "rate": 75.4,
+   "people": 6,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "Adscent-52 (1663897)229-BudgetAutoQuotes": {
+   "conv": 21,
+   "amount": 16.44,
+   "avg": 0.783,
+   "ops": 75,
+   "rate": 28.0,
+   "people": 8,
+   "same_ip_ips": 2,
+   "same_ip_convs": 4
+  },
+  "B452-4 2461-RP - best money": {
+   "conv": 4,
+   "amount": 34.92,
+   "avg": 8.7302,
+   "ops": 0,
+   "rate": null,
+   "people": 0,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "Adscent-52 (611178)239-Financebuzz-Home": {
+   "conv": 95,
+   "amount": 119.99,
+   "avg": 1.263,
+   "ops": 82,
+   "rate": 115.9,
+   "people": 4,
+   "same_ip_ips": 30,
+   "same_ip_convs": 60
+  },
+  "B452-4 2454 D - EZ Auto": {
+   "conv": 74,
+   "amount": 284.84,
+   "avg": 3.8492,
+   "ops": 65,
+   "rate": 113.8,
+   "people": 2,
+   "same_ip_ips": 19,
+   "same_ip_convs": 38
+  },
+  "Affiliati-15378 (42598) NerdWallet Auto": {
+   "conv": 81,
+   "amount": 221.82,
+   "avg": 2.7385,
+   "ops": 82,
+   "rate": 98.8,
+   "people": 1,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2436 LN - QS auto": {
+   "conv": 75,
+   "amount": 213.16,
+   "avg": 2.8422,
+   "ops": 71,
+   "rate": 105.6,
+   "people": 2,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "Ashnova-128 [3683] NerdWallet Auto Insurance": {
+   "conv": 149,
+   "amount": 782.0,
+   "avg": 5.2483,
+   "ops": 129,
+   "rate": 115.5,
+   "people": 6,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2412 LN - QW Auto": {
+   "conv": 100,
+   "amount": 918.67,
+   "avg": 9.1867,
+   "ops": 101,
+   "rate": 99.0,
+   "people": 2,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2391 D - Quote Wizard Auto": {
+   "conv": 101,
+   "amount": 488.56,
+   "avg": 4.8373,
+   "ops": 100,
+   "rate": 101.0,
+   "people": 2,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2118 RP - Quote Wizard Home": {
+   "conv": 77,
+   "amount": 166.23,
+   "avg": 2.1589,
+   "ops": 110,
+   "rate": 70.0,
+   "people": 6,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2346 C - Smarter Auto": {
+   "conv": 64,
+   "amount": 49.58,
+   "avg": 0.7747,
+   "ops": 9,
+   "rate": 711.1,
+   "people": 1,
+   "same_ip_ips": 28,
+   "same_ip_convs": 63
+  },
+  "B452-4 2369 1UP - Quote Blizzard": {
+   "conv": 29,
+   "amount": 226.68,
+   "avg": 7.8164,
+   "ops": 52,
+   "rate": 55.8,
+   "people": 2,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2413 LN - QW Home": {
+   "conv": 79,
+   "amount": 184.14,
+   "avg": 2.3309,
+   "ops": 83,
+   "rate": 95.2,
+   "people": 1,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  },
+  "B452-4 2210 C - QW AUTO": {
+   "conv": 89,
+   "amount": 66.89,
+   "avg": 0.7516,
+   "ops": 113,
+   "rate": 78.8,
+   "people": 5,
+   "same_ip_ips": 0,
+   "same_ip_convs": 0
+  }
+ },
+ "people": {
+  "郑杰": {
+   "conv": 40,
+   "amount": 172.01,
+   "avg": 4.3003,
+   "ops": 73,
+   "rate": 54.8,
+   "offers": 3
+  },
+  "陈帅": {
+   "conv": 100,
+   "amount": 193.24,
+   "avg": 1.9324,
+   "ops": 123,
+   "rate": 81.3,
+   "offers": 5
+  },
+  "陈朋": {
+   "conv": 95,
+   "amount": 522.45,
+   "avg": 5.4994,
+   "ops": 131,
+   "rate": 72.5,
+   "offers": 6
+  },
+  "郑义程": {
+   "conv": 102,
+   "amount": 389.57,
+   "avg": 3.8193,
+   "ops": 128,
+   "rate": 79.7,
+   "offers": 5
+  },
+  "陈仕荣": {
+   "conv": 127,
+   "amount": 384.97,
+   "avg": 3.0313,
+   "ops": 152,
+   "rate": 83.6,
+   "offers": 5
+  },
+  "高峰": {
+   "conv": 109,
+   "amount": 364.68,
+   "avg": 3.3457,
+   "ops": 139,
+   "rate": 78.4,
+   "offers": 6
+  },
+  "钟奕": {
+   "conv": 98,
+   "amount": 426.32,
+   "avg": 4.3502,
+   "ops": 111,
+   "rate": 88.3,
+   "offers": 5
+  },
+  "张波": {
+   "conv": 79,
+   "amount": 574.94,
+   "avg": 7.2778,
+   "ops": 85,
+   "rate": 92.9,
+   "offers": 3
+  },
+  "陈虹佑": {
+   "conv": 77,
+   "amount": 182.25,
+   "avg": 2.3668,
+   "ops": 107,
+   "rate": 72.0,
+   "offers": 3
+  },
+  "杨松柏": {
+   "conv": 55,
+   "amount": 292.81,
+   "avg": 5.3238,
+   "ops": 64,
+   "rate": 85.9,
+   "offers": 2
+  },
+  "周港": {
+   "conv": 10,
+   "amount": 89.93,
+   "avg": 8.993,
+   "ops": 15,
+   "rate": 66.7,
+   "offers": 2
+  },
+  "李铜": {
+   "conv": 57,
+   "amount": 327.51,
+   "avg": 5.7458,
+   "ops": 69,
+   "rate": 82.6,
+   "offers": 5
+  }
+ },
+ "pairs": [
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "李铜",
+   "conv": 5,
+   "ops": 8,
+   "rate": 62.5,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "杨松柏",
+   "conv": 1,
+   "ops": 8,
+   "rate": 12.5,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "郑义程",
+   "conv": 1,
+   "ops": 6,
+   "rate": 16.7,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "钟奕",
+   "conv": 4,
+   "ops": 20,
+   "rate": 20.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "陈仕荣",
+   "conv": 0,
+   "ops": 6,
+   "rate": 0.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "陈帅",
+   "conv": 2,
+   "ops": 5,
+   "rate": 40.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "陈朋",
+   "conv": 1,
+   "ops": 7,
+   "rate": 14.3,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "陈虹佑",
+   "conv": 6,
+   "ops": 10,
+   "rate": 60.0,
+   "same_ip_convs": 4
+  },
+  {
+   "offer": "Adscent-52 (1663897)229-BudgetAutoQuotes",
+   "person": "高峰",
+   "conv": 1,
+   "ops": 5,
+   "rate": 20.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Adscent-52 (611178)239-Financebuzz-Home",
+   "person": "钟奕",
+   "conv": 16,
+   "ops": 15,
+   "rate": 106.7,
+   "same_ip_convs": 8
+  },
+  {
+   "offer": "Adscent-52 (611178)239-Financebuzz-Home",
+   "person": "陈帅",
+   "conv": 55,
+   "ops": 48,
+   "rate": 114.6,
+   "same_ip_convs": 32
+  },
+  {
+   "offer": "Adscent-52 (611178)239-Financebuzz-Home",
+   "person": "陈朋",
+   "conv": 6,
+   "ops": 4,
+   "rate": 150.0,
+   "same_ip_convs": 4
+  },
+  {
+   "offer": "Adscent-52 (611178)239-Financebuzz-Home",
+   "person": "陈虹佑",
+   "conv": 18,
+   "ops": 15,
+   "rate": 120.0,
+   "same_ip_convs": 16
+  },
+  {
+   "offer": "Affiliati-15378 (42598) NerdWallet Auto",
+   "person": "陈虹佑",
+   "conv": 53,
+   "ops": 82,
+   "rate": 64.6,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "周港",
+   "conv": 3,
+   "ops": 3,
+   "rate": 100.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "杨松柏",
+   "conv": 54,
+   "ops": 56,
+   "rate": 96.4,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "陈仕荣",
+   "conv": 8,
+   "ops": 8,
+   "rate": 100.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "陈帅",
+   "conv": 7,
+   "ops": 10,
+   "rate": 70.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "陈朋",
+   "conv": 34,
+   "ops": 34,
+   "rate": 100.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "Ashnova-128 [3683] NerdWallet Auto Insurance",
+   "person": "高峰",
+   "conv": 15,
+   "ops": 18,
+   "rate": 83.3,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "张波",
+   "conv": 21,
+   "ops": 25,
+   "rate": 84.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "李铜",
+   "conv": 7,
+   "ops": 9,
+   "rate": 77.8,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "郑义程",
+   "conv": 8,
+   "ops": 13,
+   "rate": 61.5,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "郑杰",
+   "conv": 10,
+   "ops": 20,
+   "rate": 50.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "陈仕荣",
+   "conv": 8,
+   "ops": 12,
+   "rate": 66.7,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2118 RP - Quote Wizard Home",
+   "person": "高峰",
+   "conv": 22,
+   "ops": 31,
+   "rate": 71.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "张波",
+   "conv": 3,
+   "ops": 5,
+   "rate": 60.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "李铜",
+   "conv": 7,
+   "ops": 10,
+   "rate": 70.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "郑义程",
+   "conv": 11,
+   "ops": 13,
+   "rate": 84.6,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "郑杰",
+   "conv": 9,
+   "ops": 13,
+   "rate": 69.2,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "陈仕荣",
+   "conv": 6,
+   "ops": 6,
+   "rate": 100.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2182 QW Home - Meta",
+   "person": "高峰",
+   "conv": 6,
+   "ops": 10,
+   "rate": 60.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "郑义程",
+   "conv": 12,
+   "ops": 23,
+   "rate": 52.2,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "钟奕",
+   "conv": 8,
+   "ops": 21,
+   "rate": 38.1,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "陈仕荣",
+   "conv": 0,
+   "ops": 10,
+   "rate": 0.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "陈帅",
+   "conv": 4,
+   "ops": 21,
+   "rate": 19.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "陈朋",
+   "conv": 2,
+   "ops": 23,
+   "rate": 8.7,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2210 C - QW AUTO",
+   "person": "高峰",
+   "conv": 7,
+   "ops": 15,
+   "rate": 46.7,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "person": "钟奕",
+   "conv": 25,
+   "ops": 9,
+   "rate": 277.8,
+   "same_ip_convs": 25
+  },
+  {
+   "offer": "B452-4 2369 1UP - Quote Blizzard",
+   "person": "周港",
+   "conv": 7,
+   "ops": 12,
+   "rate": 58.3,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2369 1UP - Quote Blizzard",
+   "person": "郑杰",
+   "conv": 21,
+   "ops": 40,
+   "rate": 52.5,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2391 D - Quote Wizard Auto",
+   "person": "郑义程",
+   "conv": 70,
+   "ops": 73,
+   "rate": 95.9,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2391 D - Quote Wizard Auto",
+   "person": "陈仕荣",
+   "conv": 26,
+   "ops": 27,
+   "rate": 96.3,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2412 LN - QW Auto",
+   "person": "张波",
+   "conv": 55,
+   "ops": 55,
+   "rate": 100.0,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2412 LN - QW Auto",
+   "person": "钟奕",
+   "conv": 45,
+   "ops": 46,
+   "rate": 97.8,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2413 LN - QW Home",
+   "person": "陈仕荣",
+   "conv": 79,
+   "ops": 83,
+   "rate": 95.2,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2436 LN - QS auto",
+   "person": "陈帅",
+   "conv": 32,
+   "ops": 39,
+   "rate": 82.1,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2436 LN - QS auto",
+   "person": "陈朋",
+   "conv": 29,
+   "ops": 32,
+   "rate": 90.6,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2441 LN - Fast Auto Quote",
+   "person": "陈朋",
+   "conv": 23,
+   "ops": 31,
+   "rate": 74.2,
+   "same_ip_convs": 0
+  },
+  {
+   "offer": "B452-4 2454 D - EZ Auto",
+   "person": "李铜",
+   "conv": 4,
+   "ops": 5,
+   "rate": 80.0,
+   "same_ip_convs": 4
+  },
+  {
+   "offer": "B452-4 2454 D - EZ Auto",
+   "person": "高峰",
+   "conv": 58,
+   "ops": 60,
+   "rate": 96.7,
+   "same_ip_convs": 26
+  },
+  {
+   "offer": "B452-4 2462 RP - Nerd Wallet Auto",
+   "person": "李铜",
+   "conv": 34,
+   "ops": 37,
+   "rate": 91.9,
+   "same_ip_convs": 0
+  }
+ ],
+ "domains": {
+  "MN": 96,
+  "MA": 76,
+  "FL": 67,
+  "CO": 56,
+  "IA": 53,
+  "PA": 51,
+  "GA": 39,
+  "WA": 34,
+  "UT": 34,
+  "TN": 32
+ },
+ "same_ip_top": [
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.187.125.193",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.249.16.230",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.186.214.115",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.129.187.213",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.236.153.125",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.247.207.61",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2346 C - Smarter Auto",
+   "ip": "97.160.255.57",
+   "conv": 3
+  },
+  {
+   "offer": "B452-4 2454 D - EZ Auto",
+   "ip": "97.160.255.57",
+   "conv": 2
+  },
+  {
+   "offer": "B452-4 2454 D - EZ Auto",
+   "ip": "97.177.76.91",
+   "conv": 2
+  },
+  {
+   "offer": "Adscent-52 (611178)239-Financebuzz-Home",
+   "ip": "70.173.6.187",
+   "conv": 2
+  }
+ ]
+}
